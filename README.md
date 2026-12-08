@@ -176,7 +176,7 @@ Session Start → View Item → Add to Cart → Begin Checkout → Add Shipping 
 ![Кореляційна матриця (Excel)](images/correlation_matrix.png)
 
 Кореляція Пірсона (Excel, Data Analysis → Correlation) між денною конверсією кожного кроку і денною CR:
-67 днів (26.11 – 31.01), воронка Observed. Значущість — t-тест, df = 65, α = 0,05 (межа |r| = 0,24).
+67 днів (26.11 – 31.01), воронка Observed. Значущість: p-value (t-тест для коефіцієнта Пірсона), зв'язок значущий при p < 0,05.
 
 ![Значущість кореляцій (Excel)](images/significance_matrix.png)
 
