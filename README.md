@@ -3,8 +3,9 @@
 Дашборд для маркетологів: трафік, конверсія та воронка покупки інтернет-магазину
 (Google Merchandise Store) за період **01.11.2020 – 31.01.2021**.
 
-- **Дашборд (Tableau Public):** [посилання]([https://public.tableau.com/](https://public.tableau.com/app/profile/miliena.hulii/viz/E-commerceSalesFunnelDashboard/e-commerce))
-- **Збережений запит BigQuery:** [посилання]([https://console.cloud.google.com/bigquery](https://console.cloud.google.com/bigquery?sq=1009557519207:3fbca196cd114e5490d20e1a258496c8))
+- **Дашборд (Tableau Public):** [посилання](https://public.tableau.com/app/profile/miliena.hulii/viz/E-commerceSalesFunnelDashboard/e-commerce)
+- **Збережений запит BigQuery:** [посилання](https://console.cloud.google.com/bigquery?sq=1009557519207:3fbca196cd114e5490d20e1a258496c8)
+
 
 ## Дані
 
