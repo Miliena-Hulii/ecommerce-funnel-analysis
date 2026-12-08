@@ -1,0 +1,7 @@
+ga4_dashboard_*/
+*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.json
