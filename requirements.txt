@@ -1,0 +1,6 @@
+pandas>=2.0
+google-cloud-bigquery>=3.10
+google-cloud-bigquery-storage>=2.20
+db-dtypes>=1.1
+pyarrow>=12.0
+tqdm>=4.60
