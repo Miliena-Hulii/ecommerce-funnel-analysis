@@ -13,8 +13,19 @@
 Сирі події агрегуються в SQL до рівня сесії, далі Python перевіряє дані та готує два CSV для Tableau.
 
 ```
-GA4 events (BigQuery) ──► sql/ga4_sessions.sql ──► src/ga4_dashboard_export.py ──► metrics.csv + funnel.csv ──► Tableau
-                          1 рядок = 1 сесія          перевірки + агрегація
+GA4 events (BigQuery)
+        │
+        ▼
+sql/ga4_sessions.sql            1 рядок = 1 сесія
+        │
+        ▼
+src/ga4_dashboard_export.py     перевірки + агрегація
+        │
+        ▼
+metrics.csv + funnel.csv
+        │
+        ▼
+Tableau Public
 ```
 
 ## Структура репозиторію
