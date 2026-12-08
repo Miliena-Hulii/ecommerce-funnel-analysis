@@ -59,31 +59,6 @@ Session Start → View Item → Add to Cart → Begin Checkout → Add Shipping 
 - **Observed** — сесії, в яких була подія кроку, незалежно від попередніх кроків.
 - **Ordered** — сесії, які пройшли всі попередні кроки по черзі (кожен крок не раніше попереднього).
 
-## Як запустити (Google Colab)
-
-```python
-!git clone https://github.com/<your-username>/ga4-ecommerce-funnel.git
-%cd ga4-ecommerce-funnel
-```
-
-У файлі `src/ga4_dashboard_export.py` вкажіть свій `PROJECT_ID`, потім:
-
-```python
-%run src/ga4_dashboard_export.py
-```
-
-Скрипт попросить авторизацію Google, покаже оцінку обсягу запиту (dry run), виведе підсумкові метрики
-для звірки з дашбордом і завантажить `metrics.csv` та `funnel.csv`.
-
-### Без Python (лише BigQuery)
-
-Запустіть `sql/metrics.sql` і `sql/funnel.sql` у консолі BigQuery → **Save results → CSV**.
-Результат той самий, що дає Python (сесії з `ga4_sessions.sql` агрегуються тими ж правилами).
-Python додатково виконує перевірки цілісності даних, яких немає в чистому SQL.
-
-Перевірки даних зупиняють експорт з помилкою (а не рахують мовчки), якщо, наприклад:
-повторюється ключ сесії, послідовна воронка більша за відкриту, замовлень більше, ніж подій purchase,
-або агрегація змінила будь-яку суму.
 
 ## Основні висновки
 
