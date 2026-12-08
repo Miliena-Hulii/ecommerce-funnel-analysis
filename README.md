@@ -49,10 +49,13 @@ Tableau Public
 | Метрика | Визначення |
 |---|---|
 | **Session** | `stream_id + user_pseudo_id + ga_session_id`; дата сесії = час першої події (UTC) |
-| **Orders** | унікальні `transaction_id` (дублі подій purchase прибрано) + покупки без ID |
-| **Revenue** | `purchase_revenue_in_usd` замовлень + покупок без ID |
-| **AOV** | Revenue / замовлення з відомою сумою |
+| **Orders** | замовлення з `transaction_id`, дублі прибрано за ключем `stream_id + user_pseudo_id + transaction_id` (4 466) + події purchase без `transaction_id` (906) = **5 372** |
+| **Revenue** | `purchase_revenue_in_usd` замовлень з ID + сума покупок без ID ($31 817) = **$340 647** |
+| **AOV** | Revenue / замовлення з відомою сумою (4 466 з ID + 456 без ID із сумою > 0 = 4 922) |
 | **CR** | сесії з покупкою / усі сесії |
+
+У CSV покупки без `transaction_id` винесені в окремі колонки (`unidentified_purchase_events`,
+`unidentified_revenue_usd`), а не змішані з `orders` і `revenue_usd`. Їх додають до показників у Tableau.
 
 **Атрибуція на рівні сесії:** покупка отримує дату, канал, landing page і пристрій сесії, в якій відбулася.
 Джерело трафіку береться з параметрів подій сесії (`source / medium / campaign`), а не з `traffic_source`,
